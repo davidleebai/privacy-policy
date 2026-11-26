@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — YouTube Direct Answer</title>
+  <style>
+    body {
+      max-width: 740px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: #1f2937;
+    }
+    h1 { color: #111827; }
+    h2 { color: #1f2937; margin-top: 28px; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — YouTube Direct Answer</h1>
+  <p><strong>Effective Date:</strong> November 25, 2026</p>
+
+  <h2>1. Overview</h2>
+  <p>
+    <strong>YouTube Direct Answer</strong> is a browser extension that helps users get the direct answer promised by a YouTube video's title with a single click, without needing to watch the entire video.
+  </p>
+
+  <h2>2. Data Collection and Storage</h2>
+  <p>
+    <strong>We do not collect, transmit, store, or sell any personal data, browsing history, or analytics on external servers.</strong> We do not operate any backend servers.
+  </p>
+  <ul>
+    <li>
+      <strong>User Preferences (Local Storage Only):</strong> Your selected preferences (such as answer engine, language preference, and an optional user-provided Google Gemini API key) are stored exclusively on your own device using Chrome's local storage API (<code>chrome.storage.local</code>).
+    </li>
+    <li>
+      <strong>YouTube Interaction:</strong> When you click the <em>Quick Answer</em> button on a YouTube thumbnail, the extension either automates YouTube's own built-in <em>Ask</em> interface directly within your browser or—only if you explicitly opt into Gemini API mode—sends the video's public URL/transcript and title directly from your browser to Google's official Gemini API (<code>generativelanguage.googleapis.com</code>) using your own API key.
+    </li>
+  </ul>
+
+  <h2>3. Third-Party Sharing</h2>
+  <p>
+    No user data is shared with the developer or any third parties. Any optional requests made in Gemini API mode go strictly between your browser and Google's Gemini API under Google's standard terms and privacy policy.
+  </p>
+
+  <h2>4. Permissions Used</h2>
+  <ul>
+    <li><code>storage</code>: Saves your extension settings locally in your browser.</li>
+    <li><code>https://www.youtube.com/*</code>: Displays the Quick Answer button on YouTube thumbnails and automates the answer view when clicked.</li>
+    <li><code>https://generativelanguage.googleapis.com/*</code> (Optional): Used only if you explicitly choose Gemini API mode and provide your own API key.</li>
+  </ul>
+
+  <h2>5. Contact</h2>
+  <p>
+    If you have any questions about this Privacy Policy, please contact the developer through the support tab on the Chrome Web Store listing.
+  </p>
+</body>
+</html>
